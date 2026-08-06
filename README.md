@@ -53,6 +53,6 @@ bun run deploy       # release → scp to CDN → Cloudflare cache purge
 | `cacheTTL` | `604800000` (7 days) | localStorage cache validity in ms |
 | `emitSecureSignals` | `false`              | Register token as a Google Secure Signal |
 
-`timeout: 0` (default) disables the race and waits for the fetch directly. Set a positive value (e.g. `1000`) to enable the timeout + cache fallback.
+`timeout: 0` (default) disables the race and waits for the fetch directly. Set a positive value (e.g.  `1000`) to enable the timeout + cache fallback.
 
 When timeout is enabled, `ident()` rejects if no ID can be resolved (fetch slow/failed and no valid cache). Callers should handle the rejection.
