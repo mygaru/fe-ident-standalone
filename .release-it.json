@@ -1,0 +1,11 @@
+{
+  "npm": {
+    "publish": false
+  },
+  "hooks": {
+    "after:bump": "bun run build"
+  },
+  "git": {
+    "commitMessage": "Release ${version}"
+  }
+}

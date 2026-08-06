@@ -1,0 +1,24 @@
+{
+  "name": "mygaruid",
+  "module": "index.ts",
+  "type": "module",
+  "version": "3.0.0",
+  "scripts": {
+    "build": "bun run build.ts",
+    "watch": "bun build entrypoints/myGaruStandalone.ts --outdir ./dist --target browser --sourcemap=inline --watch --format iife",
+    "dev-server": "bun ./dev/server.ts --watch",
+    "release": "bun x release-it",
+    "deploy": "bun run release && scp dist/myGaruStandalone.js root@adt-cdn-source1-us.verta.host:/var/www/cdn/static && bash ./build/clean_cache.sh",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/google-publisher-tag": "^1.20250428.0",
+    "bun-types": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "release-it": "^16.2.1"
+  }
+}

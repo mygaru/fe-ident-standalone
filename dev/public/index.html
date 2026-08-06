@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>test</title>
+    <!--    <script src="https://player.bidmatic.io/prebidlink/LKM3b/hbw_master_266844_14380.js" async></script>-->
+    <!--    <script src="https://cdn.mgaru.dev/static/myGaruStandalone.js" ></script>-->
+    <script src="/dist/myGaruStandalone.js" async></script>
+    <!--    <script> !(function () { window.googletag = window.googletag || {}; window.vmpbjs = window.vmpbjs || {}; window.vpb = window.vpb || {}; vpb.cmd = vpb.cmd || []; vpb.st=Date.now();  vpb.fastLoad = true; googletag.cmd = googletag.cmd || []; vmpbjs.cmd = vmpbjs.cmd || []; var cmds = []; try{ cmds = googletag.cmd.slice(0); googletag.cmd.length = 0; }catch(e){} var ready = false; function exec(cb) { return cb.call(googletag); } var overriden = false; googletag.cmd.push(function () { overriden = true; googletag.cmd.unshift = function (cb) { if (ready) { return exec(cb); } cmds.unshift(cb); if (cb._startgpt) { ready = true; for (var k = 0; k < cmds.length; k++) { exec(cmds[k]); } } }; googletag.cmd.push = function (cb) { if (ready) { return exec(cb); } cmds.push(cb); }; }); if(!overriden){ googletag.cmd.push = function (cb) { cmds.push(cb); }; googletag.cmd.unshift = function (cb) { cmds.unshift(cb); if (cb._startgpt) { ready = true; if (googletag.apiReady) { cmds.forEach(function (cb) { googletag.cmd.push(cb); }); } else { googletag.cmd = cmds; } } }; } var dayMs = 36e5, cb = Math.floor(Date.now()*Math.random()), vpbSrc = '//player.bidmatic.io/prebidlink/' + cb + '/wrapper_hb_752617_18625.js', pbSrc = vpbSrc.replace('wrapper_hb', 'hb'), gptSrc = '//securepubads.g.doubleclick.net/tag/js/gpt.js', c = document.head || document.body || document.documentElement; function loadScript(src, cb) { var s = document.createElement('script'); s.src = src; s.defer=false; c.appendChild(s); s.onload = cb; s.onerror = function(){ var fn = function(){}; fn._startgpt = true; googletag.cmd.unshift(fn); }; return s; } loadScript(pbSrc); loadScript(gptSrc); loadScript(vpbSrc); })() </script>-->
+
+</head>
+<body>
+<script>
+    // googletag.cmd.push(function () {
+    //     googletag.pubads().setCategoryExclusion('PREPOST');
+    //     googletag.defineSlot('/74221397/HBMP_ADUNIT_3', [[300,250], [426,158]], 'banner_bottom').addService(googletag.pubads());
+    //     googletag.pubads().enableSingleRequest();
+    //     googletag.enableServices();
+    // });
+</script>
+<div id="banner_bottom" class="message">
+    <script type='text/javascript'>
+        // googletag.cmd.push(function() { googletag.display('banner_bottom'); });
+    </script>
+</div>
+
+<script>
+    var mygaru = window.mygaru || {};
+    mygaru.cmd = mygaru.cmd || [];
+    mygaru.cmd.push(function () {
+        const app = mygaru.init();
+        app.ident({timeout: 1000, cacheTTL: 7 * 24 * 60 * 60 * 1000}).then(function (id) {
+            console.log('THIS IS MYGARU ID', id)
+        })
+        app.identV2({timeout: 1000, cacheTTL: 7 * 24 * 60 * 60 * 1000}).then(function (result) {
+            console.log('THIS IS MYGARU V2', result)
+        })
+    })
+</script>
+</body>
+</html>
